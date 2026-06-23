@@ -1,0 +1,483 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* MENU */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:rgba(0,0,0,0.85);
+}
+
+.logo{
+    color:white;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#00d95f;
+}
+
+/* CAPA */
+
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1600') center center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    position:relative;
+    padding-top:70px;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+    position:relative;
+    z-index:1;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#009c3b;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#007a2e;
+}
+
+/* SEÇÕES */
+
+.section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.section h2{
+    color:#009c3b;
+    margin-bottom:30px;
+}
+
+/* CARDS */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    width:280px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+
+.card h3{
+    margin-bottom:10px;
+}
+
+/* JOGOS */
+
+.jogo .placar{
+    font-size:2rem;
+    font-weight:bold;
+    color:#009c3b;
+    margin:15px 0;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#009c3b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Américas */
+.brasil { border-top:6px solid #009c3b; }
+.argentina { border-top:6px solid #74acdf; }
+.uruguai { border-top:6px solid #6cb4ee; }
+.paraguai { border-top:6px solid #d52b1e; }
+.colombia { border-top:6px solid #fcd116; }
+.equador { border-top:6px solid #fcd116; }
+.canada { border-top:6px solid #ff0000; }
+.estados-unidos { border-top:6px solid #3c3b6e; }
+.mexico { border-top:6px solid #006847; }
+.panama { border-top:6px solid #d21034; }
+.haiti { border-top:6px solid #00209f; }
+
+/* Europa */
+.alemanha { border-top:6px solid #000000; }
+.franca { border-top:6px solid #0055a4; }
+.espanha { border-top:6px solid #aa151b; }
+.portugal { border-top:6px solid #006600; }
+.inglaterra { border-top:6px solid #ce1126; }
+.escocia { border-top:6px solid #0065bd; }
+.croacia { border-top:6px solid #ff0000; }
+.belgica { border-top:6px solid #000000; }
+.holanda { border-top:6px solid #ff6600; }
+.suecia { border-top:6px solid #006aa7; }
+.noruega { border-top:6px solid #ba0c2f; }
+.suica { border-top:6px solid #ff0000; }
+.austria { border-top:6px solid #ed2939; }
+.tchequia { border-top:6px solid #11457e; }
+
+/* África */
+.marrocos { border-top:6px solid #c1272d; }
+.senegal { border-top:6px solid #00853f; }
+.gana { border-top:6px solid #ce1126; }
+.egito { border-top:6px solid #ce1126; }
+.tunisia { border-top:6px solid #e70013; }
+.argelia { border-top:6px solid #006233; }
+.costa-do-marfim { border-top:6px solid #f77f00; }
+.africa-do-sul { border-top:6px solid #007749; }
+.rd-congo { border-top:6px solid #007fff; }
+
+/* Ásia */
+.japao { border-top:6px solid #bc002d; }
+.coreia-do-sul { border-top:6px solid #cd2e3a; }
+.ira { border-top:6px solid #239f40; }
+.iraque { border-top:6px solid #ce1126; }
+.qatar { border-top:6px solid #8a1538; }
+.arabia-saudita { border-top:6px solid #006c35; }
+.jordania { border-top:6px solid #007a3d; }
+.uzbequistao { border-top:6px solid #0099b5; }
+
+/* Oceania */
+.australia { border-top:6px solid #012169; }
+.nova-zelandia { border-top:6px solid #00247d; }
+
+/* Outros */
+.cabo-verde { border-top:6px solid #003893; }
+.curacao { border-top:6px solid #002b7f; }
+.bosnia { border-top:6px solid #002f6c; }
+.turquia { border-top:6px solid #e30a17; }
+
+.cards-selecoes{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(220px, 1fr));
+    gap:10px;
+    margin-top:15px;
+}
+
+.card-selecao{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card-selecao:hover{
+    transform:translateY(-8px);
+}
+
+.card-selecao .bandeira{
+    font-size:3rem;
+}
+
+.card-selecao h3{
+    margin:15px 0 10px;
+}
+
+.card-selecao p{
+    color:#009c3b;
+    font-weight:bold;
+}
+.hero h1{
+    font-size:5rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    text-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+.titulo-copa{
+    position:absolute;
+    top:30px;
+    left:40px;
+    z-index:2;
+
+    color:#ffffff;
+    font-size:2rem;
+    font-weight:700;
+    letter-spacing:2px;
+
+    background:rgba(0,0,0,0.4);
+    padding:10px 20px;
+    border-radius:10px;
+
+    backdrop-filter:blur(5px);
+}
+/* ========================================== */
+/*        AJUSTES PARA CELULAR - RESPONSIVO   */
+/* ========================================== */
+
+/* Menu - deixa ele se ajustar */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 5%;
+        gap: 10px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    /* Título da capa diminui */
+    .hero h1 {
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .titulo-copa {
+        font-size: 1.3rem;
+        left: 20px;
+        top: 15px;
+        padding: 8px 15px;
+    }
+
+    /* Seções ficam mais estreitas */
+    .section {
+        padding: 50px 5%;
+    }
+
+    /* Cards ficam um abaixo do outro */
+    .cards, .cards-selecoes {
+        gap: 15px;
+    }
+
+    .card, .card-selecao {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    /* Botão fica fácil de clicar */
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Ainda menor - telas muito pequenas */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .menu a {
+        font-size: 0.9rem;
+    }
+}
+/* ESTILOS JOGOS AO VIVO */
+.card-jogo-ao-vivo {
+    background: #fff5f5;
+    border-left: 5px solid #ff0000;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255,0,0,0.15);
+    margin-bottom: 20px;
+}
+.ao-vivo-tag {
+    background: #ff0000;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+    animation: piscar 1.2s infinite;
+}
+@keyframes piscar { 0%{opacity:1;} 50%{opacity:0.5;} 100%{opacity:1;} }
+.placar-ao-vivo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff0000;
+    margin: 10px 0;
+}
+.cards-jogos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.card-jogo {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-left: 5px solid #009c3b;
+}
+.jogo-data {
+    color: #009c3b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.jogo-times {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.time { display: flex; align-items: center; gap: 8px; }
+.jogo-local { color: #666; font-size: 0.9rem; margin-top: 10px; }
+
+/* ============================= */
+/* ESTILOS COMPLETOS PARA OS JOGOS */
+/* ============================= */
+
+/* Container dos jogos */
+.cards-jogos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/* Card JOGANDO AGORA */
+.card-jogo-ao-vivo {
+    background: #fff5f5;
+    border-left: 5px solid #ff0000;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.ao-vivo-tag {
+    background: #ff0000;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+    animation: piscar 1.2s infinite;
+}
+
+@keyframes piscar {
+    0% {opacity:1;}
+    50% {opacity:0.5;}
+    100% {opacity:1;}
+}
+
+.placar-ao-vivo {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff0000;
+    margin: 10px 0;
+}
+
+/* Card dos próximos jogos */
+.card-jogo {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-left: 5px solid #009c3b;
+}
+
+.jogo-data {
+    color: #009c3b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.jogo-times {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.jogo-local {
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
